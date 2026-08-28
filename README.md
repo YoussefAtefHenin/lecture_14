@@ -2,7 +2,7 @@
 # lecture_14
 
 
-
+<img width="447" height="762" alt="Screenshot 2026-08-28 220558" src="https://github.com/user-attachments/assets/42862c16-578a-4ee6-a257-c46ea112c853" />
 <img width="452" height="761" alt="Screenshot 2026-08-28 220619" src="https://github.com/user-attachments/assets/456cc5a0-a970-499a-b139-98f46d6e47d3" />
 <img width="464" height="783" alt="Screenshot 2026-08-28 220846" src="https://github.com/user-attachments/assets/a1380489-d470-4895-9920-ccfb9b422a7b" />
 <img width="452" height="773" alt="Screenshot 2026-08-28 220639" src="https://github.com/user-attachments/assets/3bfedab2-3a8d-4936-a05c-139f9190207a" />
